@@ -10,8 +10,8 @@ const APPLE_EN = 'https://www.apple.com/legal/privacy/';
 const A = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
 const DATE_TR = '18 Aralık 2026';
 const DATE_EN = 'December 18, 2026';
-const UPDATED_TR = '23 Aralık 2026';
-const UPDATED_EN = 'December 23, 2026';
+const UPDATED_TR = '24 Aralık 2026';
+const UPDATED_EN = 'December 24, 2026';
 const nav = (cur) => `<nav aria-label="Sayfalar / Pages">${[
   ['index.html', 'Ana sayfa'],
   ['gizlilik.html', 'Gizlilik Politikası'],
