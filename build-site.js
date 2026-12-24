@@ -12,9 +12,6 @@ const DATE_TR = '18 Aralık 2026';
 const DATE_EN = 'December 18, 2026';
 const UPDATED_TR = '23 Aralık 2026';
 const UPDATED_EN = 'December 23, 2026';
-/** Yalnızca 1.0.0 (1) deneme sürümü için. O sürüm kapatılınca ikisini de '' yap. */
-const TRIAL_TR = " TestFlight'taki 1.0.0 (1) deneme sürümü ise RevenueCat'e uygulama her açıldığında bağlanır.";
-const TRIAL_EN = ' The 1.0.0 (1) TestFlight test version, however, connects to RevenueCat every time the app is opened.';
 const nav = (cur) => `<nav aria-label="Sayfalar / Pages">${[
   ['index.html', 'Ana sayfa'],
   ['gizlilik.html', 'Gizlilik Politikası'],
@@ -87,7 +84,7 @@ const privacyTr = [
 <li>satın alma yaptığında ya da "Satın alımları geri yükle"ye dokunduğunda,</li>
 <li>bu cihazda daha önce satın alma yaptıysan (ödemesi tamamlanmamış olsa da) ya da aboneliğin bulunduysa, uygulamayı her açtığında ve uygulamaya her döndüğünde (aboneliğin sürüyor mu diye bakmak için).</li>
 </ul>
-<p>Bağlantı bir kez kurulunca uygulamayı tamamen kapatana kadar açık kalabilir.${TRIAL_TR}</p>
+<p>Bağlantı bir kez kurulunca uygulamayı tamamen kapatana kadar açık kalabilir.</p>
 <p>Bağlantı kurulduğunda RevenueCat'e şunlar gider:</p>
 <ul>
 <li><strong>Satın alma geçmişin (varsa):</strong> Lararium'da hangi planı aldığın, işlem numarası, fiyat, başlangıç, yenileme ve bitiş tarihleri, deneme ve iptal durumu.</li>
@@ -145,7 +142,7 @@ const privacyEn = [
 <li>when you make a purchase or tap "Satın alımları geri yükle" (Restore Purchases),</li>
 <li>each time you open or return to the app, if you made a purchase (even one whose payment was not completed) or a subscription was found on this device before (to check whether it is still active).</li>
 </ul>
-<p>Once made, the connection may stay open until you fully close the app.${TRIAL_EN}</p>
+<p>Once made, the connection may stay open until you fully close the app.</p>
 <p>When connected, the following is sent to RevenueCat:</p>
 <ul>
 <li><strong>Your purchase history (if any):</strong> which Lararium plan you bought, transaction number, price, start, renewal and expiry dates, trial and cancellation status.</li>
@@ -183,7 +180,7 @@ fs.writeFileSync(dir + '/gizlilik.html', page('gizlilik.html', 'Gizlilik Politik
 
 // ---------- Destek ----------
 const faqTr = [
-  ['Verilerim nerede?', `Günlüğün, ruh hâlin ve adın yalnızca kendi cihazında (iCloud Yedekleme açıksa cihaz yedeğinde de); biz göremeyiz. Yalnızca Premium ekranını açarsan, satın alma ya da geri yükleme yaparsan veya daha önce abone olduysan satın alma geçmişi, rastgele bir kimlik, cihaz bilgisi ve ülke RevenueCat'te (ABD) işlenir; yazdıkların buna dahil değildir.${TRIAL_TR} Ayrıntılar için <a href="gizlilik.html">Gizlilik Politikası</a>.`],
+  ['Verilerim nerede?', `Günlüğün, ruh hâlin ve adın yalnızca kendi cihazında (iCloud Yedekleme açıksa cihaz yedeğinde de); biz göremeyiz. Yalnızca Premium ekranını açarsan, satın alma ya da geri yükleme yaparsan veya daha önce abone olduysan satın alma geçmişi, rastgele bir kimlik, cihaz bilgisi ve ülke RevenueCat'te (ABD) işlenir; yazdıkların buna dahil değildir. Ayrıntılar için <a href="gizlilik.html">Gizlilik Politikası</a>.`],
   ['Verilerimi nasıl silerim?', `Uygulamada <strong>Ben › Tüm verilerimi sil</strong>. Yalnızca soru cevaplarını silmek için <strong>Cevaplarımı sil</strong>. Silme işlemi geri alınamaz. Uygulamayı kaldırmak da cihazdaki tüm verileri siler. Bunlar aboneliğini iptal etmez ve RevenueCat'teki abonelik kaydını silmez; o kaydın silinmesi için Apple sipariş numaranla bize yaz.`],
   ['Premium aboneliğimi nasıl iptal ederim?', `iPhone'unda <strong>Ayarlar</strong>'ı aç, en üstte adına dokun, <strong>Abonelikler › Lararium</strong> bölümünde <strong>Aboneliği İptal Et</strong>'i seç. Dönem bitiminden en az 24 saat önce iptal edersen yeni dönemin ücreti alınmaz. Ücretsiz denemenin bitmesine en az 24 saat kala iptal edersen ücret alınmaz.`],
   ['Satın alımlarımı nasıl geri yüklerim?', `Aynı Apple hesabıyla giriş yapılmış cihazda Premium ekranını aç ve <strong>Satın alımları geri yükle</strong>'ye dokun.`],
@@ -191,7 +188,7 @@ const faqTr = [
   ['Zor bir andayım, ne yapmalıyım?', `Şu an kendini ya da başkasını tehlikede hissediyorsan hemen <strong>112</strong>'yi ara. Uzun süredir zorlanıyorsan bir psikolog, psikiyatrist ya da aile hekimine başvurmak iyi bir adımdır. Uygulamadaki <strong>Zor an</strong> düğmesi de destek seçeneklerini gösterir; bu ekran her zaman ücretsizdir.`],
 ];
 const faqEn = [
-  ['Where is my data?', `Your journal, moods and name are only on your own device (and in your device backup if iCloud Backup is on); we cannot see them. Only if you open the Premium screen, make or restore a purchase, or have subscribed before, purchase history, a random ID, device information and country are processed by RevenueCat (USA); what you write is not part of this.${TRIAL_EN} See the <a href="gizlilik.html">Privacy Policy</a> for details.`],
+  ['Where is my data?', `Your journal, moods and name are only on your own device (and in your device backup if iCloud Backup is on); we cannot see them. Only if you open the Premium screen, make or restore a purchase, or have subscribed before, purchase history, a random ID, device information and country are processed by RevenueCat (USA); what you write is not part of this. See the <a href="gizlilik.html">Privacy Policy</a> for details.`],
   ['How do I delete my data?', `In the app, go to <strong>Ben › Tüm verilerimi sil</strong> (Delete all my data). To delete only your answers, use <strong>Cevaplarımı sil</strong>. Deletion cannot be undone. Removing the app also deletes all data on the device. Neither cancels your subscription or deletes your subscription record at RevenueCat; to have that record deleted, write to us with your Apple order number.`],
   ['How do I cancel Premium?', `On your iPhone, go to <strong>Settings › your name › Subscriptions › Lararium</strong> and tap <strong>Cancel Subscription</strong>. Cancel at least 24 hours before the period ends to avoid the next charge. If you cancel at least 24 hours before the free trial ends, you are not charged.`],
   ['How do I restore purchases?', `On a device signed in with the same Apple Account, open the Premium screen and tap <strong>Satın alımları geri yükle</strong> (Restore purchases).`],
